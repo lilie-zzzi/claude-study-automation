@@ -1,0 +1,23 @@
+{
+  "blocks": [
+    { "type": "meta", "text": "Commerce 2FA3  |  Topic 3  |  Discounted Cash Flow Valuation" },
+    { "type": "h1", "text": "3. Annuities" },
+    { "type": "h2", "text": "3.3 Ordinary annuity vs. Annuity due → 要不要乘 (1 + r)" },
+    { "type": "bullet", "text": "**Ordinary annuity** (普通年金): payments occur __at the end of each period__;" },
+    { "type": "bullet", "text": "**Annuity due** (期初年金): payments occur __at the beginning of each period__." },
+    { "type": "table", "widths": [1560, 1200, 1200, 1200, 1200, 1200, 1200, 600],
+      "rows": [["", "t = 0", "t = 1", "t = 2", "t = 3", "t = 4", "t = 5", ""],
+               ["Ordinary", "", "1,000", "1,000", "1,000", "1,000", "1,000", "共 5 笔"],
+               ["Due", "1,000", "1,000", "1,000", "1,000", "1,000", "", "共 5 笔"]] },
+    { "type": "p", "text": "==Ordinary 是 i = (1 to 5); Due 是 i = (0 to 4)==" },
+    { "type": "p", "text": "解释: 每一笔都早一期发生, 所以每一笔少折现一次, 整个 sum × (1 + r)。" },
+    { "type": "formula",
+      "symbolic": "PV(Annuity due) = PV(Ordinary annuity) × (1 + r)",
+      "numeric": "PV(Annuity due) = 3,889.65 × 1.09 = 4,239.72" },
+    { "type": "p", "text": "辨析: 不是多付一笔: 笔数一样, 每一笔少折现一次。" },
+    { "type": "h1", "text": "4. 必背清单" },
+    { "type": "num", "text": "Annuity due = Ordinary annuity × (1 + r).", "list": "mustknow" },
+    { "type": "h1", "text": "5. 高频陷阱" },
+    { "type": "num", "text": "正确说法: annuity due 和 ordinary annuity 笔数相同。不要选 \"annuity due 多一笔\"。", "list": "traps" }
+  ]
+}
